@@ -1,6 +1,6 @@
 # 雪花AI写作 · Snowflake AI Writing
 
-> 本地优先的 AI 写作工作台：内置雪花法、大纲法、随写、卡片法、一页纸等创作方法，支持接入 OpenAI 兼容模型的流式多轮 AI 助手，全部作品数据保存在本机。
+> 纯本地 AI 写作工作台：内置雪花法、大纲法、随写、卡片法、一页纸等创作方法，支持接入 OpenAI 兼容模型的流式多轮 AI 助手，全部作品数据保存在本机。
 
 [![最新版本](https://img.shields.io/github/v/release/zznwpu/ai-writing?label=最新版本)](https://github.com/zznwpu/ai-writing/releases/latest)
 [![平台](https://img.shields.io/badge/平台-Windows%2010%20%2F%2011-0078D4)](#系统要求)
